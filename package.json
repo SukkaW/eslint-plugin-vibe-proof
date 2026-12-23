@@ -42,6 +42,7 @@
     "foxts": "^5.9.2"
   },
   "devDependencies": {
+    "@eslint-sukka/node": "^9.3.3",
     "@istanbuljs/nyc-config-typescript": "^1.0.2",
     "@swc-node/register": "^1.12.1",
     "@swc/core": "^1.16.32",
