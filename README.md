@@ -121,6 +121,8 @@ export default [
       'vibe-proof/react-no-unnecessary-use-callback': 'error',
       // Disallow unnecessary `useMemo` calls
       'vibe-proof/react-no-unnecessary-use-memo': 'error',
+      // Disallow unused variables in React hook dependency arrays
+      'vibe-proof/react-no-unused-hook-dependency': 'error',
       // Disallow calling a `useState` setter synchronously in an effect
       'vibe-proof/react-no-use-effect-watching': 'error',
       // Disallow `useState` without its setter — use `useRef` or `foxact/use-singleton`

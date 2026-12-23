@@ -35,6 +35,7 @@ import react_no_performance_impacting_array_find from './rules/react-no-performa
 import react_no_render_function_prop from './rules/react-no-render-function-prop';
 import react_no_unnecessary_use_callback from './rules/react-no-unnecessary-use-callback';
 import react_no_unnecessary_use_memo from './rules/react-no-unnecessary-use-memo';
+import react_no_unused_hook_dependency from './rules/react-no-unused-hook-dependency';
 import react_no_use_effect_watching from './rules/react-no-use-effect-watching';
 import react_no_use_state_as_ref from './rules/react-no-use-state-as-ref';
 import react_no_useless_components from './rules/react-no-useless-components';
@@ -108,6 +109,7 @@ const plugin: ESLint.Plugin = {
         'vibe-proof/react-no-render-function-prop': 'error',
         'vibe-proof/react-no-unnecessary-use-callback': 'error',
         'vibe-proof/react-no-unnecessary-use-memo': 'error',
+        'vibe-proof/react-no-unused-hook-dependency': 'error',
         'vibe-proof/react-no-use-effect-watching': 'error',
         'vibe-proof/react-no-use-state-as-ref': 'error',
         'vibe-proof/react-no-useless-components': 'error',
@@ -169,6 +171,7 @@ const plugin: ESLint.Plugin = {
     'react-no-render-function-prop': react_no_render_function_prop,
     'react-no-unnecessary-use-callback': react_no_unnecessary_use_callback,
     'react-no-unnecessary-use-memo': react_no_unnecessary_use_memo,
+    'react-no-unused-hook-dependency': react_no_unused_hook_dependency,
     'react-no-use-effect-watching': react_no_use_effect_watching,
     'react-no-use-state-as-ref': react_no_use_state_as_ref,
     'react-no-useless-components': react_no_useless_components,
